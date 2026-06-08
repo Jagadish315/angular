@@ -1,1 +1,37 @@
-<h1>Hello World</h1>
+<!-- <h2>Template-Driven Form and Signal</h2> -->
+
+<!-- <input 
+[(ngModel)]="name"
+(ngModelChange)="name.set($event)"
+placeholder="Enter your name"/>
+<br>
+<input 
+[(ngModel)]="email"
+(ngModelChange)="email.set($event)"
+placeholder="Enter your email"/>
+<br>
+<button (click)="submitForm()">Submit</button>
+<p>Name: {{ name() }}</p>
+<p>Email: {{ email() }}</p> -->
+
+<h2>Reactive Form with Signal</h2>
+<form [formGroup]="form" (ngSubmit)="submitForm()">
+<!-- <form [formGroup]="form"> -->
+  <label for="name">Name:</label>
+  <input id="name" formControlName="name" placeholder="Enter your name"/>
+  <br>
+  <label for="email">Email:</label>
+  <input id="email" formControlName="email" placeholder="Enter your email"/>
+  <br>
+  <button type="submit">Submit</button>
+  <!-- <button (click)="submitForm()">Submit</button> -->
+</form>
+
+  <!-- <pre>{{ userSignal() | json }}</pre> -->
+
+
+<app-card
+[title]="`Angular Course`"
+[description]="`Learn Angular with our comprehensive course.`">
+</app-card>
+
